@@ -5,7 +5,10 @@
 </div>
 
 <h1 align="center">Hi 👋, I'm Vedant Satpute</h1>
-<h3 align="center">DevOps Engineer | Cloud Engineer | DevSecOps Engineer | SRE </h3>
+<div align="center">
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=00C4FF&center=true&vCenter=true&width=900&lines=AWS+Cloud+Engineer;DevOps+%26+DevSecOps+Engineer;Terraform+%7C+Docker+%7C+Kubernetes;CI%2FCD+Automation+Specialist;Building+Reliable+Cloud+Infrastructure;Infrastructure+as+Code+Advocate" />
+</div>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/vedant-satpute-29076b272/" target="_blank">
