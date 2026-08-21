@@ -11,7 +11,7 @@
 
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vedant-satpute-29076b272/" target="_blank">
+  <a href="https://www.linkedin.com/in/vedant-satpute-devops/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:vedantsatpute007@gmail.com">
@@ -59,7 +59,7 @@ I'm a **DevOps / Cloud Engineer** focused on building reliable, secure, and scal
 ### 📫 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/vedant-satpute-29076b272/" target="_blank">LinkedIn</a> •
+  <a href="https://www.linkedin.com/in/vedant-satpute-devops/" target="_blank">LinkedIn</a> •
   <a href="mailto:vedantsatpute007@gmail.com">Email</a> •
   <a href="https://vedant-dev-ops-portfolio-gx11.vercel.app" target="_blank">Portfolio</a>
 </p>
